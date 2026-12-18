@@ -8,3 +8,11 @@ test_that("Unequal length", {
   y <- rnorm(100)
   expect_error(myplot(x,y), "x and y must have equal length")
 })
+
+
+test_that("Invisible result", {
+  x <- 1:5
+  y <- 1:5
+  res <- myplot(x, y)
+  expect_equal(res, list(x = x, y = y))
+})
