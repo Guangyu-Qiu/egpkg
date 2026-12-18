@@ -2,6 +2,16 @@
 
 using namespace Rcpp;
 
+//' Match the nearest neighbor
+//'
+//' Finds the nearest neighbor for each element in a numeric vector.
+//'
+//'@param x A numeric vector.
+//'
+//' @return A list with two vectors (`indices`, `values`).
+//' @examples
+//' ps_match(c(1,5,7,9))
+//' @export
 // [[Rcpp::export]]
 List ps_match(const NumericVector & x) {
 
