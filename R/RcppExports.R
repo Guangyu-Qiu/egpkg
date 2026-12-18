@@ -9,7 +9,9 @@
 #'
 #' @return A list with two vectors (`indices`, `values`).
 #' @examples
-#' ps_match(c(1,5,7,9))
+#' set.seed(648)
+#' x <- runif(10)
+#' ps_match()
 #' @export
 ps_match <- function(x) {
     .Call(`_egpkg_ps_match`, x)
