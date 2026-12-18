@@ -23,6 +23,10 @@ myplot <- function(x, y) {
     stop("x and y must be numeric")
   }
 
+  if (length(x) != length(y)) {
+    stop("x and y must have equal length")
+  }
+
   plot(x, y, col = "blue", pch = 19, cex = 2)
 
   invisible(
