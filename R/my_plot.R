@@ -27,7 +27,7 @@ myplot <- function(x, y) {
     stop("x and y must have equal length")
   }
 
-  plot(x, y, col = "blue", pch = 19, cex = 2)
+  graphics::plot(x, y, col = "blue", pch = 19, cex = 2)
 
   invisible(
     list(
